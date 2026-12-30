@@ -1,14 +1,7 @@
-# Implementation
+# Implementation and output contract
 
-## Your required work
-Build staging and one order fact in DuckDB using SQL/dbt Core or Python+SQL; cast types, enforce non-null IDs, uniqueness and documented value handling.
+`src/load.py`, `sql/staging.sql`, `sql/fct_orders.sql` (or dbt equivalent) — executable initial and incremental load, reject handling.
 
-Implement incremental insert/upsert or merge by order ID with a recorded watermark/batch manifest. Define how older or invalid rows are quarantined or replayed; do not assume order timestamp is an update timestamp.
+`outputs/batch_runs.csv`: batch_id, boundary_start, boundary_end, raw_count, rejected_count, accepted_count, inserted_count, updated_count, final_count, total_amount, duration_seconds, status. `outputs/reconciliation.csv`: metric, incremental_value, full_value, difference, status.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
-
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+Record exact runnable commands or report refresh instructions, tested versions, inputs, method, output lineage and any deviations. All paths refer to the participant's delivery repository.

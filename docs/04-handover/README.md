@@ -1,12 +1,7 @@
-# Technical/analytical handover
+# Sponsor decision and technical handover
 
-## Your required work
-Reconcile resulting fact to a full rebuild for the same period (row counts, key differences, revenue totals). Report runtime on the actual laptop without promising large-scale savings.
+Decision: Approve the local incremental proof only when complete accepted batches reconcile identically to the full rebuild; otherwise rework duplicate/watermark policy.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
+Write a 300–500 word sponsor memo with 3 measured findings, 2 next actions and one risk/unknown. Report target achievements and misses, recommend pilot/rework/retain where appropriate. Include practical runbook and known constraints.
 
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+`docs/04-handover/runbook.md` + `recommendation.md` — next batch, replay, failed load, cost/performance trade-offs.
