@@ -1,4 +1,4 @@
-# MTL-SOLO-DE-003 — Incremental Transaction Processing Pipeline
+# MTL-SOLO-DE-053 — Incremental Transaction Processing Pipeline
 
 **Mettelo Solo Project** | Data Engineering / Analytics Engineering | Intermediate | 7–10 days | 1 participant
 
@@ -70,8 +70,12 @@ The core solution must be achievable without a required paid API, cloud subscrip
 - [Local build guide](project/LOCAL_BUILD_GUIDE.md)
 - [Data source register](data/SOURCE_REGISTER.md)
 
+## Repository identity
+
+Catalogue ID: `MTL-SOLO-DE-053`. Intended canonical repository name: `MTL-SOLO-DE-053-incremental-transaction-pipeline`. Until the GitHub repository is renamed, its current URL remains valid.
+
 ## Solo submission
-This repository is the challenge specification. Create your own delivery repository named `MTL-SOLO-DE-003-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
+This repository is the challenge specification. Create your own delivery repository named `MTL-SOLO-DE-053-<your-handle>` (or equivalent), invite your designated Mettelo reviewer, follow the repository structure, complete the final submission template, tag `v1.0-mettelo-submission`, and submit its URL. Work independently and declare external or AI-assisted contributions. Do not submit credentials or large raw files.
 
 ## Scope boundary
 No enterprise cloud orchestration, CDC guarantees, streaming or full BI system. Batch replay is a simulation using dated sample orders.

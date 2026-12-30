@@ -1,4 +1,4 @@
-# Project Brief — MTL-SOLO-DE-003
+# Project Brief — MTL-SOLO-DE-053
 
 ## 1. Business context
 Daily reporting repeatedly reloads all orders into analytical tables. The growing transaction history wastes processing time and reruns risk duplicates. A local proof of incremental behaviour is needed before rollout.
