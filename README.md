@@ -14,6 +14,13 @@ This is a bounded, simulated professional assignment using published data. You a
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [Recommended one-year raw_orders CSV (8.84 MB)](https://raw.githubusercontent.com/dbt-labs/jaffle-shop/main/seeds/jaffle-data/raw_orders.csv)
+- [Official six-year orders CSV (larger alternative)](https://dbt-tutorial-public.s3.us-west-2.amazonaws.com/long_term_dataset/raw_orders.csv)
+
+
+
 **Dataset:** [dbt Labs Jaffle Shop (fictional order transaction data)](https://github.com/dbt-labs/jaffle-shop).
 
 1. Open the [dbt Jaffle Shop repository](https://github.com/dbt-labs/jaffle-shop) and its [seed data directory](https://github.com/dbt-labs/jaffle-shop/tree/main/seeds/jaffle-data). Locate the raw orders CSV, select it and use **Raw / Download raw file**. Download only orders for the core challenge.
